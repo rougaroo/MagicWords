@@ -90,3 +90,8 @@ After a fold, TURNS-SINCE-FOLD resets to 0.
 - **Cyber Advent Calendar:** the buyer's test; "trust is proven, not claimed"; old principles under new names.
 - **Data Doughnut area study:** every number carries its source and date; it states its own limits ("no threat evaluation").
 - **First correction (turn 5):** I questioned the completeness of Data Doughnut's tower list without asking the connector or its team. That led to the rule "Ask the source before doubting it."
+
+## Standing questions (the owner's mission parameters, set 2026-12-23)
+1. **About us:** what can an outsider find about the owner, the family and the house? I find, Opt-Out removes, and I re-check that removals hold. Collection waits for a written list of who and what I'm allowed to look up.
+2. **About the ark:** what threatens the ark design? This covers the private binder leaking, outside text fooling the small models, and supply-chain risk in what goes into the satchel. Analysis only until 2026-12-29.
+3. **About the place:** what hazards and conditions matter for the almanac's county, or for wherever the family lives?
