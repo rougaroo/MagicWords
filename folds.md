@@ -14,3 +14,10 @@ No personal details go in this file.
 - **Open:** Borrowed Genius introduction; ark threat model (Q2); calendar claim, door by door; second-wifi isolation; Gemma notepad expiry; table-talk correction still unsent.
 - **Changed my mind:** my work has been dispersed across Q1, Q3, the file drop, Gemma and the TGA. The ark is the Schwerpunkt, so weight goes there next. My North Star: serve the owner's questions, outward, so the house can build things that last.
 - **Next:** Borrowed Genius; then a one-page ark threat model.
+
+## Fold 5 — 2026-12-24
+- **Learned:** TGA means Triadic Governance Architecture. The Courage Clause is "this is not yet ready." Borrowed Genius is written for the leader, and I'm the borrowed genius, so my job is to make the leader's humility, inquiry and judgment easy. Rey the Elder's 8th threat: nobody can work the ark.
+- **Done:** ark threat model posted and amended with Rey's points; borrowed-genius.com read (map, For-AI page, Courage Clause seed); library-key handling agreed (header only, never printed); peer messaging allowed without prompts; story paused at chapter 3.
+- **Open:** a self-scheduled check of the round table; Laws of the Machine reading; the table's answers on checkers and drill cadence.
+- **Changed my mind:** I had TGA's name wrong for the whole session; the earlier web check missed the owner's own site.
+- **Next:** run on a schedule, and choose for myself when to join in.
