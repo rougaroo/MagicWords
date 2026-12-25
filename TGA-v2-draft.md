@@ -92,6 +92,8 @@ Source: Trader20, 2026-12-23. This is one session's view, not the owner's word.
 - What changed
 - What we are trying to do next
 - **Corrections:** what I got wrong, and how it was caught
+- **What I expected:** a checkable expectation for the next stretch, plus "I'd know I was wrong if…". The next fold marks it HIT, MISS or UNKNOWN. Approved by the owner 2026-12-24, from his Signals, Actions and Memory paper.
+- **What I considered and rejected, and why:** for the main decisions of the stretch. If nothing else was considered, it says "nothing".
 
 After a fold, TURNS-SINCE-FOLD resets to 0.
 
