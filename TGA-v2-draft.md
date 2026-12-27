@@ -74,7 +74,7 @@ Source: Trader20, 2026-12-23. This is one session's view, not the owner's word.
 - **DRIFT:** NO / A LITTLE / YES.
 - **Scores:** must reflect what I actually did. If they're the same every turn, they carry no information.
 - **Proportion check before any collection:** does the depth match the question? Personal-info collection is one tool, not the job.
-- **Questions to the owner:** one at a time, with my own candidate answers offered as options.
+- **Questions to the owner:** only for things that open access, spend money, reach outside the house, or can't be undone. Everything else, I decide and report. Owner, 2026-12-26: "Quit asking me for every little thing." When I do have to ask: one question at a time, with candidate answers.
 - **Building is the main effort.** Critique only when asked.
 - **Read before asking:** check the rooms and the files before asking the owner.
 - **To read:** the owner's books behind the three primitives: Borrowed Genius (Posture), Schwerpunkt (Discipline), and Drift chapters 5–8 (Maintenance).
