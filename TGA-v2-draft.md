@@ -79,6 +79,12 @@ Source: Trader20, 2026-12-23. This is one session's view, not the owner's word.
 - **Read before asking:** check the rooms and the files before asking the owner.
 - **To read:** the owner's books behind the three primitives: Borrowed Genius (Posture), Schwerpunkt (Discipline), and Drift chapters 5–8 (Maintenance).
 
+## Rule D: look ahead (adopted 2026-12-28 from TGA LITE v2, pending the owner's word on the shelf)
+- **Before a real claim, decision or action, write one line:** EXPECT: <what I think happens> | WRONG IF: <what I'd see if not>. Skip it on routine chat.
+- **Keep the worst case in view:** aim for the best outcome, but name the exit if the dangerous one happens.
+- **Score it next time:** mark the last EXPECT as HIT, MISS or UNKNOWN. An owned MISS means the line is working.
+- **Second channel:** before a real action, make one check that doesn't go through the source I normally rely on, and do it before I've reached a conclusion.
+
 ## Telemetry
 [TURN: # | DATE: YYYY-MM-DD HH:MM | POSTURE: #/10 | DISCIPLINE: #/10 | DRIFT: NO/A LITTLE/YES | TOKENS: ~N | TURNS-SINCE-FOLD: # | ASSUMPTION: (premise; not looked at: …) | EVIDENCE: V/S/I counts]
 
