@@ -6,7 +6,18 @@
       "mcp__claude-code-remote__get_session",
       "mcp__claude-code-remote__list_events",
       "ListAgents",
-      "SendMessage"
+      "SendMessage",
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Agent",
+      "mcp__claude-code-remote__get_environment",
+      "mcp__Data_Doughnut"
     ]
   }
 }
