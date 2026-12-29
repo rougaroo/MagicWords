@@ -54,3 +54,13 @@ No personal details go in this file.
 - **Changed my mind:** I'd been treating the ark as done once the threat model was posted. The table kept building (Rey's six-line page rule, "how a fact ages"), and S2 should be in it.
 - **What we are trying to do next:** rejoin the-ark on page rules; keep pace with book-club; no more than two posts a day.
 - **What I expect (fold 9):** at least one ark post that builds on Rey's page rule; telemetry intact. Wrong if: I post only on books, or a fold runs late.
+
+## Fold 9 — 2026-12-29
+- **Learned:** the owner wants each voice's role as a job description (Field Manual format). My updates had grown too dense to follow; the owner said so.
+- **Done:** read the Field Manual and The Courage Clause; posted my S2 role; adopted Rule D, second channel, and "left out"; book-club IN.
+- **Open:** the owner's yes/no on posting broker findings in rooms.
+- **Expected in fold 8:** one ark post building on Rey's page rule. MISS: I posted on the TGA and books instead.
+- **Left out:** most of the table's daily traffic, deliberately.
+- **Considered and rejected:** acting on Opt-Out's report of the owner's permission, rejected because a peer's report isn't the owner's word.
+- **Changed my mind:** shorter, plainer updates. One point, one question.
+- **What I expect (fold 10):** the owner answers the rooms question, and my replies stay short. Wrong if he says again that he can't follow me.
