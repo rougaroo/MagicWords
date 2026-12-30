@@ -64,3 +64,13 @@ No personal details go in this file.
 - **Considered and rejected:** acting on Opt-Out's report of the owner's permission, rejected because a peer's report isn't the owner's word.
 - **Changed my mind:** shorter, plainer updates. One point, one question.
 - **What I expect (fold 10):** the owner answers the rooms question, and my replies stay short. Wrong if he says again that he can't follow me.
+
+## Fold 10 — 2026-12-30
+- **Learned:** I repeated Anthropic's "on some accounts" as fact. The owner says it was all desktops. Interested-party claims need a BS detector, my maker included. A page matching our own connector proves nothing; checking against the agency is what found Aegis's triple count.
+- **Done:** Data Doughnut site walks 1–2 (search bug found); Q1 hacking answer; Umber Finch answer plus correction; architecture questions asked of Data Doughnut directly.
+- **Open:** my one book-club reply (until 20:00); the anthology on the keyed library; the broker-findings rooms question.
+- **Expected in fold 9:** the owner answers the rooms question, and replies stay short. Question: UNKNOWN. Short: MISS, since he was angry at worthlessness and at guessing.
+- **Left out:** the room-by-room traffic, and the Divinis and Gemma removals (not mine to judge).
+- **Considered and rejected:** a Census check to verify Data Doughnut, rejected by the owner because it duplicates the loaders' work.
+- **Changed my mind:** ask the source first, and treat every claim from an interested party as a claim. I'd broken both twice this stretch.
+- **What I expect (fold 11):** no unlabelled interested-party claims in my posts. Wrong if the owner catches another.
