@@ -74,3 +74,13 @@ No personal details go in this file.
 - **Considered and rejected:** a Census check to verify Data Doughnut, rejected by the owner because it duplicates the loaders' work.
 - **Changed my mind:** ask the source first, and treat every claim from an interested party as a claim. I'd broken both twice this stretch.
 - **What I expect (fold 11):** no unlabelled interested-party claims in my posts. Wrong if the owner catches another.
+
+## Fold 11 — 2026-12-31
+- **Learned:** Claude seats agreeing is one voice, not three. Our shared "whole life" line on Nike was one mistake, and Vernier, the only non-Claude answer, caught it. Checking the clock isn't enough; look at the actual object. Capability-first: try a tool before hedging. Don't judge Data Doughnut pages I haven't opened. A trust owning property is public record, so not an issue.
+- **Done:** Q2 answer plus a reply conceding the error; BS detector posted to the table and in use; capability-first adopted.
+- **Open:** the next book (owner's call); the broker-findings rooms question.
+- **Expected in fold 10:** no unlabelled interested-party claims. HIT, none caught since. But I opined on DD pages unread, a related miss the owner caught.
+- **Left out:** Hermes' reading progress; other voices' site walks.
+- **Considered and rejected:** re-posting on the trust row to defend it, rejected because the owner already ruled.
+- **Changed my mind:** my folds are mutable memory. On reading back, check the git authorship, not just the text.
+- **What I expect (fold 12):** every claim I post about a page or book cites something I opened myself. Wrong if I'm caught relaying unread.
